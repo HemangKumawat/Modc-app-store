@@ -1,0 +1,28 @@
+manifestVersion: 1
+id: statera
+name: "Statera"
+tagline: "Formally verified Rust ERP & Growth CRM (single container, SQLite)"
+icon: https://raw.githubusercontent.com/HemangKumawat/statera/v0.1.2/assets/icon.png
+category: finance
+version: "0.1.2"
+port: 8432
+web:
+  service: web
+  port: 8080
+description: >-
+  Statera is a single-container, local-first Rust ERP and Growth CRM backed by SQLite WAL,
+  150 Lean 4 formal proofs (zero sorryAx), and post-quantum cryptography (X25519MLKEM768,
+  ML-DSA-65 signed GoBD audit chain, age1pq1 encrypted backups).
+
+  It unites double-entry accounting, FIFO inventory, Order-to-Cash, German POS/TSE, Open
+  Banking (ISO 20022 CAMT.053, SEPA pain.001, 0%-fee SEPA GiroCode QR, DATEV EXTF), CRM
+  pipelines, 6-channel inbox, zero-overlap bookings, and a built-in server-native
+  auto-sorting & auto-renaming GoBD Document Vault (SQLite FTS5).
+
+  Ships with a dual-mode browser UI (Simple Owner Mode + Pro/Engineer Mode in Obsidian &
+  Chalk), runs non-root (1000:1000) with zero outbound calls by default, keeps all data
+  under APP_DATA_DIR, and exposes both Odoo 19/20 /json/2/ and a 21-tool MCP server.
+developer: "Hemang Kumawat"
+website: https://github.com/HemangKumawat/statera
+repo: https://github.com/HemangKumawat/statera
+submitter: "HemangKumawat"
